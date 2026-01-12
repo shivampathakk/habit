@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@habit.com",
+      "password": "admin123",
+      "role": "admin",
+      "status": "active",
+      "profileImage": "",
+      "createdAt": 1700000000000,
+      "updatedAt": 1700000000000
+    },
+    {
+      "id": "2c33",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "profileImage": "file:///storage/emulated/0/Android/data/com.habittracker/files/Pictures/3bd114be-2665-45d7-9013-46accb38b7ef.jpg",
+      "createdAt": 1768228142011,
+      "updatedAt": 1768234124931
+    }
+  ],
+  "habits": [
+    {
+      "id": "5d9b",
+      "userId": "2c33",
+      "title": "morning walk",
+      "description": "I have to do it",
+      "category": "Health",
+      "frequency": "daily",
+      "customDays": [],
+      "startDate": "2026-01-12",
+      "reminderTime": "20:02",
+      "priority": "medium",
+      "active": true,
+      "updatedAt": 1768228251177,
+      "createdAt": 1768228219676
+    }
+  ],
+  "completions": [
+    {
+      "id": "09cb",
+      "habitId": "5d9b",
+      "userId": "2c33",
+      "date": "2026-01-12",
+      "done": true,
+      "createdAt": 1768228357107,
+      "updatedAt": 1768230284594
+    }
+  ]
+}
